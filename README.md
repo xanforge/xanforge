@@ -1,11 +1,11 @@
-# Godbless Niboro — XanForge
+# Blxkhearted Xvn - XanForge
 
 **Python automation developer since June 2023**
 
 I build practical automation for small businesses and teams: Telegram bots, API integrations, workflow automation, and file/spreadsheet tools in Python. My work is focused on reliable, usable systems that remove repetitive manual work — lead intake, alerts, logging, monitoring, and data handling.
 
 - 🌐 Portfolio: [xanforge.github.io](https://xanforge.github.io)
-- 💼 LinkedIn: [linkedin.com/in/godbless-niboro-985562436](https://www.linkedin.com/in/godbless-niboro-985562436)
+
 - 📧 Email: [xandamaestro@gmail.com](mailto:xandamaestro@gmail.com)
 - 📱 Phone / WhatsApp: +2347037950212
 
@@ -74,7 +74,7 @@ What I build:
 
 - 📧 [xandamaestro@gmail.com](mailto:xandamaestro@gmail.com)
 - 📱 +2347037950212
-- 💼 [LinkedIn](https://www.linkedin.com/in/godbless-niboro-985562436)
+
 - 🌐 [xanforge.github.io](https://xanforge.github.io)
 
 > Build skills. Build systems. Build relentlessly.
