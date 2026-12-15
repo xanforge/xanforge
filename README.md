@@ -32,6 +32,18 @@ A defensive security learning lab. I use it to study how attacks work so I can b
 ### [autorevive-ng](https://github.com/xanforge/autorevive-ng)
 A demo project exploring automation for Nigerian auto services. Labelled honestly as a demo, not a production client system.
 
+## Build in public — recent devlogs
+
+Small, tested improvements shipped in the open. The pattern behind them: handle input the way people actually send it, fail loudly instead of silently, and back each fix with a test.
+
+- [Your spreadsheet is not a database — a SQLite order log in Python stdlib](https://xanforge.github.io/blog/sqlite-order-log-python-stdlib.html) — integer kobo, parameterised queries, `CHECK` constraints
+- [Three silent ways a static site breaks — now caught in CI](https://github.com/xanforge/autorevive-ng/issues/1) — duplicate ids, `target="_blank"` without `noopener`, dangling `label for`
+- [A cookie named "secure" is not a Secure cookie](https://github.com/xanforge/pentest-lab/issues/1) — parsing cookie attributes, not flag words in names/values
+- [Organize the files people actually send you](https://github.com/xanforge/file-automation-tool/issues/1) — WhatsApp-era types like `.opus`, `.heic` and `.pptx` no longer filed as "Other"
+- [Amounts as people actually type them (₦1,250.50)](https://github.com/xanforge/client-workflow-automation/issues/1) — parsing real-world money input without float drift
+- [Alert thresholds that don't cry wolf](https://github.com/xanforge/telegram-api-monitor/issues/1) — monitoring alerts people still trust
+- [Normalise Nigerian phone formats so reformatting cannot bypass dedupe](https://github.com/xanforge/telegram-lead-alert-bot/issues/1) — `+234…`, `234…` and `0…` treated as one lead
+
 ## Open source
 
 Contributor to **[Argus](https://github.com/argus-code-scanning/argus-codescan-mcp)** — an open-source security scanner (SAST, secrets, malware, IaC) built in Python.
