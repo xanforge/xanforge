@@ -34,15 +34,18 @@ A demo project exploring automation for Nigerian auto services. Labelled honestl
 
 ## Build in public — recent devlogs
 
-Small, tested improvements shipped in the open. The pattern behind them: handle input the way people actually send it, fail loudly instead of silently, and back each fix with a test.
+Small, tested improvements shipped in the open. The pattern behind them: handle input the way people actually send it, fail loudly instead of silently, and back each fix with a test. This week's theme was hostile and oddly-shaped input — a message that wants to become a spreadsheet formula, headers no template predicted, file names Windows refuses, and a reminder time that changes meaning across timezones.
 
+- [10am in Lagos is not 10am everywhere — zoneinfo reminders in Python stdlib](https://xanforge.github.io/blog/zoneinfo-reminders-python-stdlib.html) — store UTC, display `Africa/Lagos`, and never trust a naive datetime
+- [A placeholder is not a label (and your customers are on phones)](https://github.com/xanforge/autorevive-ng/issues/2) — real form labels, `aria-labelledby` that resolves, and a `width=device-width` viewport, checked in CI
+- [X-Frame-Options: banana is not clickjacking protection](https://github.com/xanforge/pentest-lab/issues/2) — validating header values, and parsing CSP directives instead of substring-matching them
+- [CON.txt is not a file name on Windows](https://github.com/xanforge/file-automation-tool/issues/2) — reserved device names, illegal characters and trailing dots rejected before a rename breaks on someone else's machine
+- [Nobody's spreadsheet says "customer,email,product,amount"](https://github.com/xanforge/client-workflow-automation/issues/2) — header aliases like `Customer Name` and `Amount (₦)`, with ambiguous columns failing loudly instead of overwriting
+- [Retrying instantly three times is just failing three times faster](https://github.com/xanforge/telegram-api-monitor/issues/2) — backoff between connection retries, so one network blip doesn't burn every attempt
+- [A customer message starting with "=" should not become a spreadsheet formula](https://github.com/xanforge/telegram-lead-alert-bot/issues/2) — CSV formula injection neutralised on export, validated contacts untouched
 - [Your spreadsheet is not a database — a SQLite order log in Python stdlib](https://xanforge.github.io/blog/sqlite-order-log-python-stdlib.html) — integer kobo, parameterised queries, `CHECK` constraints
 - [Three silent ways a static site breaks — now caught in CI](https://github.com/xanforge/autorevive-ng/issues/1) — duplicate ids, `target="_blank"` without `noopener`, dangling `label for`
 - [A cookie named "secure" is not a Secure cookie](https://github.com/xanforge/pentest-lab/issues/1) — parsing cookie attributes, not flag words in names/values
-- [Organize the files people actually send you](https://github.com/xanforge/file-automation-tool/issues/1) — WhatsApp-era types like `.opus`, `.heic` and `.pptx` no longer filed as "Other"
-- [Amounts as people actually type them (₦1,250.50)](https://github.com/xanforge/client-workflow-automation/issues/1) — parsing real-world money input without float drift
-- [Alert thresholds that don't cry wolf](https://github.com/xanforge/telegram-api-monitor/issues/1) — monitoring alerts people still trust
-- [Normalise Nigerian phone formats so reformatting cannot bypass dedupe](https://github.com/xanforge/telegram-lead-alert-bot/issues/1) — `+234…`, `234…` and `0…` treated as one lead
 
 ## Open source
 
