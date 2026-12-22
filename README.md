@@ -1,13 +1,12 @@
-# Blxkhearted Xvn — Developer (XanForge) & Recording Artist
+# Blxkhearted Xvn — Developer (XanForge)
 
-**Blxkhearted Xvn** is a software developer and recording artist. As **XanForge**, he builds Python/PHP automation, Telegram bots, API integrations, trading tools, security tooling and indie games. As Blxkhearted Xvn, he releases rap music — same person, two crafts.
+**Blxkhearted Xvn**, building as **XanForge**, is a software developer working in Python/PHP automation, Telegram bots, API integrations, trading tools, security tooling and indie games.
 
-- 🌐 Official hub (music + developer): https://alien-season.vercel.app/links
+- 🌐 Website: https://alien-season.vercel.app/links
 - 🛠️ Portfolio: https://xanforge.github.io
-- 🎵 Music: https://audiomack.com/blxkheartedxvn · https://genius.com/artists/Blxkhearted-xvn
 - 📧 xandamaestro@gmail.com
 
-## Featured developer projects
+## Featured projects
 
 ### [BX Trader](https://github.com/xanforge/bx-demo-trader)
 Multi-chain memecoin trading bot on Telegram — auto-detects any chain, CA, DexScreener/pump.fun link or ticker; token intel cards, scanner, rug checks, auto-sell ladders, PnL tracking. Live: https://t.me/bxdemotrader_bot
@@ -19,7 +18,7 @@ Authorized bug bounty pentesting CLI — scope-guarded recon, security audits, n
 Trading charting platform built around Structure Engulfing Volume (SEV). Live: https://sev-radar.vercel.app
 
 ### [Alien Season](https://github.com/xanforge/alien-season-music-life)
-Free music life-sim game. Play: https://alien-season.vercel.app · itch.io: https://blxkheartedxvn.itch.io/alien-season
+Free life-sim game. Play: https://alien-season.vercel.app · itch.io: https://blxkheartedxvn.itch.io/alien-season
 
 ### [Neon Fists: Global](https://github.com/xanforge/neon-fists-global)
 3D arena fighting game — 30 fighters, global fight styles. Play: https://neon-fists-global.vercel.app
@@ -33,5 +32,3 @@ Free music life-sim game. Play: https://alien-season.vercel.app · itch.io: http
 
 ## Stack
 Python · PHP · JavaScript · REST APIs · Telegram Bot API · SQLite · Linux · Git/GitHub
-
-*Searching for the music? Start at the [official hub](https://alien-season.vercel.app/links). Searching for the developer? You're here — XanForge is Blxkhearted Xvn.*
