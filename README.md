@@ -1,95 +1,37 @@
-# Blxkhearted Xvn - XanForge
+# Blxkhearted Xvn — Developer (XanForge) & Recording Artist
 
-**Python automation developer since June 2023**
+**Blxkhearted Xvn** is a software developer and recording artist. As **XanForge**, he builds Python/PHP automation, Telegram bots, API integrations, trading tools, security tooling and indie games. As Blxkhearted Xvn, he releases rap music — same person, two crafts.
 
-I build practical automation for small businesses and teams: Telegram bots, API integrations, workflow automation, and file/spreadsheet tools in Python. My work is focused on reliable, usable systems that remove repetitive manual work — lead intake, alerts, logging, monitoring, and data handling.
+- 🌐 Official hub (music + developer): https://alien-season.vercel.app/links
+- 🛠️ Portfolio: https://xanforge.github.io
+- 🎵 Music: https://audiomack.com/blxkheartedxvn · https://genius.com/artists/Blxkhearted-xvn
+- 📧 xandamaestro@gmail.com
 
-- 🌐 Portfolio: [xanforge.github.io](https://xanforge.github.io)
+## Featured developer projects
 
-- 📧 Email: [xandamaestro@gmail.com](mailto:xandamaestro@gmail.com)
-- 📱 Phone / WhatsApp: +2347037950212
+### [BX Trader](https://github.com/xanforge/bx-demo-trader)
+Multi-chain memecoin trading bot on Telegram — auto-detects any chain, CA, DexScreener/pump.fun link or ticker; token intel cards, scanner, rug checks, auto-sell ladders, PnL tracking. Live: https://t.me/bxdemotrader_bot
 
-## Featured projects
+### [BX Pentest Toolkit](https://github.com/xanforge/bx-pentest-toolkit)
+Authorized bug bounty pentesting CLI — scope-guarded recon, security audits, nmap-style port scanner, checklists and report generator.
 
-### [telegram-lead-alert-bot](https://github.com/xanforge/telegram-lead-alert-bot)
-A Python Telegram lead-intake bot for small businesses: lead capture with validation, duplicate filtering, urgent-lead flagging, owner alerts, and a spreadsheet/CSV log with a daily summary. Ships as a single-file executable (`.pyz`) with GitHub Actions CI — test matrix across Python 3.10–3.12, executable build, demo, and release workflows. CI is green.
+### [SEV Radar](https://github.com/xanforge/sev-radar)
+Trading charting platform built around Structure Engulfing Volume (SEV). Live: https://sev-radar.vercel.app
 
-### [telegram-api-monitor](https://github.com/xanforge/telegram-api-monitor)
-Monitoring tooling built around the Telegram Bot API — checking API/service health and surfacing alerts instead of silent failures.
+### [Alien Season](https://github.com/xanforge/alien-season-music-life)
+Free music life-sim game. Play: https://alien-season.vercel.app · itch.io: https://blxkheartedxvn.itch.io/alien-season
 
-### [client-workflow-automation](https://github.com/xanforge/client-workflow-automation)
-Workflow automation patterns for client operations: connecting the steps between intake, processing, notification, and record-keeping so work moves without manual chasing.
+### [Neon Fists: Global](https://github.com/xanforge/neon-fists-global)
+3D arena fighting game — 30 fighters, global fight styles. Play: https://neon-fists-global.vercel.app
 
-### [file-automation-tool](https://github.com/xanforge/file-automation-tool)
-File-handling automation in Python — organising, processing, and transforming files and spreadsheet data that would otherwise be done by hand.
+### Automation & bots
+- [telegram-lead-alert-bot](https://github.com/xanforge/telegram-lead-alert-bot) — lead intake, validation, dedupe, owner alerts
+- [telegram-api-monitor](https://github.com/xanforge/telegram-api-monitor) — API uptime/response monitoring
+- [client-workflow-automation](https://github.com/xanforge/client-workflow-automation) — spreadsheet-to-API workflow automation
+- [file-automation-tool](https://github.com/xanforge/file-automation-tool) — safe folder organisation and duplicate detection
+- [forge-browser](https://github.com/xanforge/forge-browser) — Android downloader browser
 
-### [xanforge.github.io](https://xanforge.github.io)
-My portfolio site: services, featured work, and contact details in one place.
+## Stack
+Python · PHP · JavaScript · REST APIs · Telegram Bot API · SQLite · Linux · Git/GitHub
 
-### [pentest-lab](https://github.com/xanforge/pentest-lab)
-A defensive security learning lab. I use it to study how attacks work so I can build safer systems — security research and education, not offensive tooling for hire.
-
-### [autorevive-ng](https://github.com/xanforge/autorevive-ng)
-A demo project exploring automation for Nigerian auto services. Labelled honestly as a demo, not a production client system.
-
-## Build in public — recent devlogs
-
-Small, tested improvements shipped in the open. The pattern behind them: handle input the way people actually send it, fail loudly instead of silently, and back each fix with a test. This week's theme was hostile and oddly-shaped input — a message that wants to become a spreadsheet formula, headers no template predicted, file names Windows refuses, and a reminder time that changes meaning across timezones.
-
-- [10am in Lagos is not 10am everywhere — zoneinfo reminders in Python stdlib](https://xanforge.github.io/blog/zoneinfo-reminders-python-stdlib.html) — store UTC, display `Africa/Lagos`, and never trust a naive datetime
-- [A placeholder is not a label (and your customers are on phones)](https://github.com/xanforge/autorevive-ng/issues/2) — real form labels, `aria-labelledby` that resolves, and a `width=device-width` viewport, checked in CI
-- [X-Frame-Options: banana is not clickjacking protection](https://github.com/xanforge/pentest-lab/issues/2) — validating header values, and parsing CSP directives instead of substring-matching them
-- [CON.txt is not a file name on Windows](https://github.com/xanforge/file-automation-tool/issues/2) — reserved device names, illegal characters and trailing dots rejected before a rename breaks on someone else's machine
-- [Nobody's spreadsheet says "customer,email,product,amount"](https://github.com/xanforge/client-workflow-automation/issues/2) — header aliases like `Customer Name` and `Amount (₦)`, with ambiguous columns failing loudly instead of overwriting
-- [Retrying instantly three times is just failing three times faster](https://github.com/xanforge/telegram-api-monitor/issues/2) — backoff between connection retries, so one network blip doesn't burn every attempt
-- [A customer message starting with "=" should not become a spreadsheet formula](https://github.com/xanforge/telegram-lead-alert-bot/issues/2) — CSV formula injection neutralised on export, validated contacts untouched
-- [Your spreadsheet is not a database — a SQLite order log in Python stdlib](https://xanforge.github.io/blog/sqlite-order-log-python-stdlib.html) — integer kobo, parameterised queries, `CHECK` constraints
-- [Three silent ways a static site breaks — now caught in CI](https://github.com/xanforge/autorevive-ng/issues/1) — duplicate ids, `target="_blank"` without `noopener`, dangling `label for`
-- [A cookie named "secure" is not a Secure cookie](https://github.com/xanforge/pentest-lab/issues/1) — parsing cookie attributes, not flag words in names/values
-
-## Open source
-
-Contributor to **[Argus](https://github.com/argus-code-scanning/argus-codescan-mcp)** — an open-source security scanner (SAST, secrets, malware, IaC) built in Python.
-
-- Added a pre-commit hook example using `argus review --staged` to block high-severity issues before commits.
-- 📄 [Pull Request #87](https://github.com/argus-code-scanning/argus-codescan-mcp/pull/87)
-
-## Services & pricing
-
-Indicative starting ranges — final quote depends on scope, integrations, and timeline. No payment is due before we agree the scope in writing.
-
-| Service | Typical range (USD) | What it covers |
-| --- | --- | --- |
-| Pilot project | $150–$250 | A small, well-scoped first build to prove the workflow — e.g. a single-purpose bot or automation with logging |
-| Standard Telegram / automation bot | $250–$750 | Lead intake, alerts, validation, database/CSV logging, deployment guidance, and handover notes |
-| Spreadsheet / website automation | $200–$500 | Spreadsheet processing, reporting automation, or a simple business website with contact/lead capture |
-
-What I build:
-
-- 🤖 Telegram bots (lead intake, alerts, order/enquiry handling)
-- 🔌 API integrations
-- 🗄️ Database-backed applications (SQLite)
-- ⚙️ Workflow and file automation
-- 📊 Spreadsheet processing and reporting
-
-## Tech stack
-
-**Languages:** `Python` `PHP` `JavaScript` `SQL` `HTML` `CSS`
-
-**Tools & platforms:** `Git` `GitHub` `GitHub Actions` `SQLite` `Telegram Bot API` `Linux` `Termux`
-
-## About, honestly
-
-- Freelance Python automation developer (XanForge) since June 2023.
-- Highest formal qualification: SSCE. My portfolio and repositories above are the evidence of my work — I don't claim a degree, and I don't list clients or testimonials I can't point to. Demo projects are labelled as demos.
-- Currently developing: advanced Python and software engineering, web security, and automation systems.
-- Open to: freelance automation projects, remote software roles, and technical collaboration.
-
-## Contact
-
-- 📧 [xandamaestro@gmail.com](mailto:xandamaestro@gmail.com)
-- 📱 +2347037950212
-
-- 🌐 [xanforge.github.io](https://xanforge.github.io)
-
-> Build skills. Build systems. Build relentlessly.
+*Searching for the music? Start at the [official hub](https://alien-season.vercel.app/links). Searching for the developer? You're here — XanForge is Blxkhearted Xvn.*
