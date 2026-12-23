@@ -3,6 +3,7 @@
 **Blxkhearted Xvn**, building as **XanForge**, is a software developer working in Python/PHP automation, Telegram bots, API integrations, trading tools, security tooling and indie games.
 
 - 🌐 Official hub: https://alien-season.vercel.app/links
+- 👨‍💻 Developer profile: https://alien-season.vercel.app/developer
 - 🛠️ Portfolio: https://xanforge.github.io/portfolio.html
 - 💼 Business contact: via the portfolio contact page (private phone/email are not published here)
 
