@@ -12,6 +12,9 @@
 ### [Xvn Language](https://github.com/xanforge/xvn-lang) · [Xvn Studio](https://xvn-studio.vercel.app/) · [Open VSX](https://open-vsx.org/extension/xanforge/xvn-studio)
 Self-hosted programming language with interpreter, bytecode VM, C transpiler, conformance tests, docs, offline web editor and editor extension.
 
+### [Nyx Starr](https://nyx-xandamaestro-9657.vercel.app)
+Independent do-bot with persistent memory, Telegram channel, and her own OAuth account-connector layer for Google, GitHub, Facebook, Threads and X — encrypted token storage, setup wizard, and approval gates before any write action. Account connections rolling out.
+
 ### [BX Trader](https://github.com/xanforge/bx-demo-trader)
 Multi-chain memecoin demo-trading bot on Telegram — auto-detects chains, contract addresses, links and tickers; intel cards, scanner, rug checks, auto-sell ladders, PnL tracking. Live: https://t.me/bxdemotrader_bot
 
